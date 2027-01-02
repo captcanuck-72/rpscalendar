@@ -7,9 +7,26 @@ X-WR-CALNAME:RPS & District Calendar
 X-WR-TIMEZONE:America/Halifax
 X-WR-CALDESC:For use with pickcel and lobby tv.
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-UID:asds-2026-2027-10@school-calendar.local
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+UID:asds-2026-2027-5@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192726Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: Grades 7-8 & 10-12: First day
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+UID:asds-2026-2027-15@school-calendar.local
 URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
  endar-2026-2027-.pdf
 CREATED:20261010T192725Z
@@ -20,7 +37,52 @@ DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
 LAST-MODIFIED:20261010T192727Z
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:ASD-S: EECD professional learning - NO CLASSES
+SUMMARY:ASD-S: K-12: Last classes before winter break
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+UID:6tgmcchl6hgjabb6chhjeb9k6lj3ab9pclh3ebb56cpmap1hcgoj0c32c8@google.com
+CREATED:20261021T195226Z
+LAST-MODIFIED:20261021T195226Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Career Fair
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+UID:asds-2026-2027-14@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192725Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: K-8: Interviews / professional learning - NO CLASSES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+UID:asds-2026-2027-1@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192725Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: Labour Day - NO CLASSES
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -38,6 +100,382 @@ LAST-MODIFIED:20261010T192727Z
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:ASD-S: Thanksgiving - NO CLASSES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270619
+UID:asds-2026-2027-31@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192726Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: 9-12: Assessment / learning demonstration / recovery
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+UID:asds-2026-2027-18@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192725Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: Classes resume
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+UID:asds-2026-2027-30@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192726Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: Victoria Day - NO CLASSES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+UID:asds-2026-2027-17@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192725Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: Holiday - NO CLASSES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+UID:asds-2026-2027-25@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192726Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: Good Friday - NO CLASSES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+UID:75i6ad1n64s38bb464ojeb9kcoo34bb265gj6b9o68pm6dpgcgpmae35co@google.com
+CREATED:20261119T135231Z
+LAST-MODIFIED:20261119T135231Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Christmas Socks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270203
+UID:asds-2026-2027-20@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192725Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: 9-12: Turnaround days - NO CLASSES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+UID:cgs34eb360s36b9n6ooj4b9k68oj6b9o64o6abb4ccp6ccb564pj0c3464@google.com
+CREATED:20261119T134941Z
+LAST-MODIFIED:20261119T134941Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Team Color Day
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+UID:74s38chkc8rjibb574r68b9k71hm4bb2c5j64b9pckrjip9l6ti3icpi74@google.com
+CREATED:20261119T135627Z
+LAST-MODIFIED:20261119T135627Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Pj Day
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+UID:asds-2026-2027-21@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192725Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: 9-12: Semester 2 starts / report cards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+UID:64s64p1l6cs3ib9hc4p66b9k6oqmabb160pjgb9o70sm8p9ickrm8e9n64@google.com
+CREATED:20261119T135332Z
+LAST-MODIFIED:20261119T135332Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Mad for Plaid
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270101
+UID:asds-2026-2027-16@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192725Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: Winter holidays - NO CLASSES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+UID:chi66d34cdgjgbb46pj3gb9kcko3eb9pcksm6b9n68rmcc1m6op3aphjcg@google.com
+CREATED:20261015T184602Z
+LAST-MODIFIED:20261015T184602Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Take Me Outside Day
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+UID:asds-2026-2027-10@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192725Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: EECD professional learning - NO CLASSES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+UID:asds-2026-2027-11@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192725Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: Remembrance Day - NO CLASSES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+UID:75hmaeb371h6cb9mcgpm6b9k68q3ibb2c8sm4b9nc4o64cpp6or34oph6o@google.com
+CREATED:20261119T135655Z
+LAST-MODIFIED:20261119T135655Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:First Day of Winter Break
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+UID:chi64cpgc4qmcbb4c8r36b9k74rj2b9pc4q62b9l6dgjee9l64s36cb460@google.com
+CREATED:20261119T135444Z
+LAST-MODIFIED:20261119T135444Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Tinsel Tuesday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261014T183000Z
+DTEND:20261014T193000Z
+UID:49ci6terqqnvv45gmded00oh36@google.com
+CREATED:20261010T205242Z
+LAST-MODIFIED:20261010T205242Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Sweet Caroline Game
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+UID:asds-2026-2027-7@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192726Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: Truth and Reconciliation Day - NO CLASSES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+UID:asds-2026-2027-32@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192726Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: 9-12: Last student day
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+UID:64pj6db2ckq30b9m65gjab9k64o36b9oc4ojcb9p6dj34dpk68pm8p9jc4@google.com
+CREATED:20261119T135636Z
+LAST-MODIFIED:20261119T135636Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Skating
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+UID:asds-2026-2027-12@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192725Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: K-8: Report preparation - NO CLASSES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+UID:6opj0dhj6kqm6b9l6go3ab9k6li3ibb26ksjeb9lc9j64pj16hh3acr56k@google.com
+CREATED:20261119T134838Z
+LAST-MODIFIED:20261119T134838Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Way to Go Assembly
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+UID:6lgj6db6c8sm6b9g64rj0b9k6tgmcbb26dimcb9g6tj3ac366hh66dhk6g@google.com
+CREATED:20261119T134741Z
+LAST-MODIFIED:20261119T134741Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Report Cards Go Home
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+UID:asds-2026-2027-26@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192726Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: Easter Monday - NO CLASSES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+UID:asds-2026-2027-27@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192726Z
+DESCRIPTION:Full-day parent/teacher interviews and professional learning.\n
+ Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).\nhttps://as
+ ds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calendar-2026-202
+ 7-.pdf\nStatic import\; later district changes will not sync automatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: K-12: Interviews / professional learning - NO CLASSES
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -59,71 +497,55 @@ SUMMARY:ASD-S: 9-12: Interviews / professional learning - NO CLASSES
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
-UID:asds-2026-2027-22@school-calendar.local
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+UID:asds-2026-2027-3@school-calendar.local
 URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
  endar-2026-2027-.pdf
-CREATED:20261010T192725Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
+CREATED:20261010T192726Z
+DESCRIPTION:Combined-level schools will communicate their transition plan.\
+ nSource: ASD-S family school calendar 2026-2027 (May 20\, 2026).\nhttps://a
+ sds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calendar-2026-20
+ 27-.pdf\nStatic import\; later district changes will not sync automatically
+ .
 LAST-MODIFIED:20261010T192727Z
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:ASD-S: Family Day - NO CLASSES
+SUMMARY:ASD-S: Grades 6 & 9: First day / transition
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-UID:16kpdlrkm8gkifq66nss572nld@google.com
-CREATED:20261010T205446Z
-LAST-MODIFIED:20261010T205446Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Social
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-UID:asds-2026-2027-11@school-calendar.local
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+UID:asds-2026-2027-19@school-calendar.local
 URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
  endar-2026-2027-.pdf
 CREATED:20261010T192725Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
+DESCRIPTION:Includes English Language Proficiency Assessment.\nSource: ASD-
+ S family school calendar 2026-2027 (May 20\, 2026).\nhttps://asds.nbed.ca/w
+ p-content/uploads/2026/05/ASD-S-FAMILY-School-Calendar-2026-2027-.pdf\nStat
+ ic import\; later district changes will not sync automatically.
 LAST-MODIFIED:20261010T192727Z
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:ASD-S: Remembrance Day - NO CLASSES
+SUMMARY:ASD-S: 9-12: Assessment / learning demonstration / recovery
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260907
-DTEND;VALUE=DATE:20260908
-UID:asds-2026-2027-1@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192725Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+UID:c8sj2phhc8o64b9g75h3gb9kccrjcb9p64ojebb3ccq38cb36oqmccj2c4@google.com
+CREATED:20261119T135040Z
+LAST-MODIFIED:20261119T135041Z
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:ASD-S: Labour Day - NO CLASSES
+SUMMARY:Candy Cane Day - Wear Red and White
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-UID:asds-2026-2027-7@school-calendar.local
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+UID:asds-2026-2027-28@school-calendar.local
 URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
  endar-2026-2027-.pdf
 CREATED:20261010T192726Z
@@ -134,13 +556,13 @@ DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
 LAST-MODIFIED:20261010T192727Z
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:ASD-S: Truth and Reconciliation Day - NO CLASSES
+SUMMARY:ASD-S: Provincial NBTA Council Day - NO CLASSES
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270524
-DTEND;VALUE=DATE:20270525
-UID:asds-2026-2027-30@school-calendar.local
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+UID:asds-2026-2027-6@school-calendar.local
 URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
  endar-2026-2027-.pdf
 CREATED:20261010T192726Z
@@ -151,52 +573,24 @@ DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
 LAST-MODIFIED:20261010T192727Z
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:ASD-S: Victoria Day - NO CLASSES
+SUMMARY:ASD-S: School improvement planning - NO CLASSES
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261014T183000Z
-DTEND:20261014T193000Z
-UID:49ci6terqqnvv45gmded00oh36@google.com
-CREATED:20261010T205242Z
-LAST-MODIFIED:20261010T205242Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+UID:64sj2chmclj38b9j64o62b9k6oq3ib9pcco38b9g70smaoplckqj0cphc4@google.com
+CREATED:20261119T135318Z
+LAST-MODIFIED:20261119T135318Z
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:Sweet Caroline Game
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270203
-UID:asds-2026-2027-20@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192725Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: 9-12: Turnaround days - NO CLASSES
+SUMMARY:Winter Wonderland (white\,silver\,grey)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-UID:chi66d34cdgjgbb46pj3gb9kcko3eb9pcksm6b9n68rmcc1m6op3aphjcg@google.com
-CREATED:20261015T184602Z
-LAST-MODIFIED:20261015T184602Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Take Me Outside Day
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270618
-DTEND;VALUE=DATE:20270619
-UID:asds-2026-2027-32@school-calendar.local
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+UID:asds-2026-2027-29@school-calendar.local
 URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
  endar-2026-2027-.pdf
 CREATED:20261010T192726Z
@@ -207,35 +601,18 @@ DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
 LAST-MODIFIED:20261010T192727Z
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:ASD-S: 9-12: Last student day
+SUMMARY:ASD-S: NBTA Branch Day - NO CLASSES
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-UID:6hh3cp9ncco34b9k6kpm8b9k6so34bb2cdj3cb9l6ph30cj3c4oj8cj3c8@google.com
-CREATED:20261119T135004Z
-LAST-MODIFIED:20261119T135005Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+UID:0tgtdeal9rvgo7ct7ldoj9pkfs@google.com
+CREATED:20261010T205420Z
+LAST-MODIFIED:20261010T205420Z
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:Color Teams Field Trip
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-UID:asds-2026-2027-12@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192725Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: K-8: Report preparation - NO CLASSES
+SUMMARY:Raven Time
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -257,205 +634,14 @@ SUMMARY:ASD-S: Kindergarten: Staggered entry
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20270101
-UID:asds-2026-2027-16@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192725Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+UID:16kpdlrkm8gkifq66nss572nld@google.com
+CREATED:20261010T205446Z
+LAST-MODIFIED:20261010T205446Z
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:ASD-S: Winter holidays - NO CLASSES
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260918
-DTEND;VALUE=DATE:20260919
-UID:asds-2026-2027-6@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192726Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: School improvement planning - NO CLASSES
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-UID:cgs34eb360s36b9n6ooj4b9k68oj6b9o64o6abb4ccp6ccb564pj0c3464@google.com
-CREATED:20261119T134941Z
-LAST-MODIFIED:20261119T134941Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Team Color Day
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-UID:asds-2026-2027-14@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192725Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: K-8: Interviews / professional learning - NO CLASSES
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-UID:6opj0dhj6kqm6b9l6go3ab9k6li3ibb26ksjeb9lc9j64pj16hh3acr56k@google.com
-CREATED:20261119T134838Z
-LAST-MODIFIED:20261119T134838Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Way to Go Assembly
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260908
-DTEND;VALUE=DATE:20260909
-UID:asds-2026-2027-2@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192726Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: Grades 1-5: First day
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260909
-DTEND;VALUE=DATE:20260910
-UID:asds-2026-2027-5@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192726Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: Grades 7-8 & 10-12: First day
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270510
-DTEND;VALUE=DATE:20270511
-UID:asds-2026-2027-29@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192726Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: NBTA Branch Day - NO CLASSES
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-UID:6pj38dhm70o3ab9ic8rm6b9k6dj64b9p6so38b9gc5ij0c1k6lgmae1o68@google.com
-CREATED:20261119T135557Z
-LAST-MODIFIED:20261119T135557Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Red and Green
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-UID:asds-2026-2027-18@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192725Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: Classes resume
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-UID:6tgmcchl6hgjabb6chhjeb9k6lj3ab9pclh3ebb56cpmap1hcgoj0c32c8@google.com
-CREATED:20261021T195226Z
-LAST-MODIFIED:20261021T195226Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Career Fair
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-UID:ccsj8c9lchijebb6cgpjcb9kc5gj8bb16lj62b9g6dij8e36clhjgohg6s@google.com
-CREATED:20261119T135506Z
-LAST-MODIFIED:20261119T135507Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Ugly Christmas Sweater
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-UID:74s38chkc8rjibb574r68b9k71hm4bb2c5j64b9pckrjip9l6ti3icpi74@google.com
-CREATED:20261119T135627Z
-LAST-MODIFIED:20261119T135627Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Pj Day
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-UID:asds-2026-2027-15@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192725Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: K-12: Last classes before winter break
+SUMMARY:Social
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -467,270 +653,6 @@ LAST-MODIFIED:20261119T135616Z
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:Minute to Win It Games
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270507
-DTEND;VALUE=DATE:20270508
-UID:asds-2026-2027-28@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192726Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: Provincial NBTA Council Day - NO CLASSES
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-UID:asds-2026-2027-21@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192725Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: 9-12: Semester 2 starts / report cards
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-UID:6ksj4d1k6osjgbb568qj4b9k6hi3ibb2cli3gbb66oomaopncos62e1p6o@google.com
-CREATED:20261119T135520Z
-LAST-MODIFIED:20261119T135521Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Waffle Wednesday
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270619
-UID:asds-2026-2027-31@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192726Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: 9-12: Assessment / learning demonstration / recovery
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-UID:75i6ad1n64s38bb464ojeb9kcoo34bb265gj6b9o68pm6dpgcgpmae35co@google.com
-CREATED:20261119T135231Z
-LAST-MODIFIED:20261119T135231Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Christmas Socks
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-UID:chi64cpgc4qmcbb4c8r36b9k74rj2b9pc4q62b9l6dgjee9l64s36cb460@google.com
-CREATED:20261119T135444Z
-LAST-MODIFIED:20261119T135444Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Tinsel Tuesday
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-UID:64sj2chmclj38b9j64o62b9k6oq3ib9pcco38b9g70smaoplckqj0cphc4@google.com
-CREATED:20261119T135318Z
-LAST-MODIFIED:20261119T135318Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Winter Wonderland (white\,silver\,grey)
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-UID:64pj6db2ckq30b9m65gjab9k64o36b9oc4ojcb9p6dj34dpk68pm8p9jc4@google.com
-CREATED:20261119T135636Z
-LAST-MODIFIED:20261119T135636Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Skating
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-UID:c8sj2phhc8o64b9g75h3gb9kccrjcb9p64ojebb3ccq38cb36oqmccj2c4@google.com
-CREATED:20261119T135040Z
-LAST-MODIFIED:20261119T135041Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Candy Cane Day - Wear Red and White
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-UID:75hmaeb371h6cb9mcgpm6b9k68q3ibb2c8sm4b9nc4o64cpp6or34oph6o@google.com
-CREATED:20261119T135655Z
-LAST-MODIFIED:20261119T135655Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:First Day of Winter Break
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-UID:0tgtdeal9rvgo7ct7ldoj9pkfs@google.com
-CREATED:20261010T205420Z
-LAST-MODIFIED:20261010T205420Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Raven Time
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-UID:asds-2026-2027-17@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192725Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: Holiday - NO CLASSES
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270329
-DTEND;VALUE=DATE:20270330
-UID:asds-2026-2027-26@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192726Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: Easter Monday - NO CLASSES
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-UID:3jnkfe2m2kff4ibkav1tti629v@google.com
-CREATED:20261010T205344Z
-LAST-MODIFIED:20261021T172934Z
-SEQUENCE:1
-STATUS:CONFIRMED
-SUMMARY:Grade 7 Immunizations
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260908
-DTEND;VALUE=DATE:20260909
-UID:asds-2026-2027-3@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192726Z
-DESCRIPTION:Combined-level schools will communicate their transition plan.\
- nSource: ASD-S family school calendar 2026-2027 (May 20\, 2026).\nhttps://a
- sds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calendar-2026-20
- 27-.pdf\nStatic import\; later district changes will not sync automatically
- .
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: Grades 6 & 9: First day / transition
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
-UID:asds-2026-2027-27@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192726Z
-DESCRIPTION:Full-day parent/teacher interviews and professional learning.\n
- Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).\nhttps://as
- ds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calendar-2026-202
- 7-.pdf\nStatic import\; later district changes will not sync automatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: K-12: Interviews / professional learning - NO CLASSES
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-UID:6lgj6db6c8sm6b9g64rj0b9k6tgmcbb26dimcb9g6tj3ac366hh66dhk6g@google.com
-CREATED:20261119T134741Z
-LAST-MODIFIED:20261119T134741Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Report Cards Go Home
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270326
-DTEND;VALUE=DATE:20270327
-UID:asds-2026-2027-25@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192726Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: Good Friday - NO CLASSES
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270312
-DTEND;VALUE=DATE:20270313
-UID:asds-2026-2027-24@school-calendar.local
-URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
- endar-2026-2027-.pdf
-CREATED:20261010T192726Z
-DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
- \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
- dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
- tomatically.
-LAST-MODIFIED:20261010T192727Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:ASD-S: K-8: Report preparation - NO CLASSES
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -751,20 +673,103 @@ SUMMARY:ASD-S: March break - NO CLASSES
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270130
-UID:asds-2026-2027-19@school-calendar.local
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+UID:6pj38dhm70o3ab9ic8rm6b9k6dj64b9p6so38b9gc5ij0c1k6lgmae1o68@google.com
+CREATED:20261119T135557Z
+LAST-MODIFIED:20261119T135557Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Red and Green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+UID:3jnkfe2m2kff4ibkav1tti629v@google.com
+CREATED:20261010T205344Z
+LAST-MODIFIED:20261021T172934Z
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY:Grade 7 Immunizations
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+UID:ccsj8c9lchijebb6cgpjcb9kc5gj8bb16lj62b9g6dij8e36clhjgohg6s@google.com
+CREATED:20261119T135506Z
+LAST-MODIFIED:20261119T135507Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Ugly Christmas Sweater
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+UID:75h62dr265gmabb46tgm4b9k68p36b9o64qm6bb360rj2pb568p66or6co@google.com
+CREATED:20261119T135425Z
+LAST-MODIFIED:20261119T135425Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Christmas Hair/Headbands/Hats
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+UID:6ksj4d1k6osjgbb568qj4b9k6hi3ibb2cli3gbb66oomaopncos62e1p6o@google.com
+CREATED:20261119T135520Z
+LAST-MODIFIED:20261119T135521Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Waffle Wednesday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+UID:asds-2026-2027-24@school-calendar.local
 URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
  endar-2026-2027-.pdf
-CREATED:20261010T192725Z
-DESCRIPTION:Includes English Language Proficiency Assessment.\nSource: ASD-
- S family school calendar 2026-2027 (May 20\, 2026).\nhttps://asds.nbed.ca/w
- p-content/uploads/2026/05/ASD-S-FAMILY-School-Calendar-2026-2027-.pdf\nStat
- ic import\; later district changes will not sync automatically.
+CREATED:20261010T192726Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
 LAST-MODIFIED:20261010T192727Z
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:ASD-S: 9-12: Assessment / learning demonstration / recovery
+SUMMARY:ASD-S: K-8: Report preparation - NO CLASSES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+UID:6hh3cp9ncco34b9k6kpm8b9k6so34bb2cdj3cb9l6ph30cj3c4oj8cj3c8@google.com
+CREATED:20261119T135004Z
+LAST-MODIFIED:20261119T135005Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Color Teams Field Trip
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+UID:asds-2026-2027-22@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192725Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:ASD-S: Family Day - NO CLASSES
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -785,25 +790,20 @@ SUMMARY:ASD-S: K-8: Last student day / final report cards
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-UID:64s64p1l6cs3ib9hc4p66b9k6oqmabb160pjgb9o70sm8p9ickrm8e9n64@google.com
-CREATED:20261119T135332Z
-LAST-MODIFIED:20261119T135332Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+UID:asds-2026-2027-2@school-calendar.local
+URL:https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Cal
+ endar-2026-2027-.pdf
+CREATED:20261010T192726Z
+DESCRIPTION:Source: ASD-S family school calendar 2026-2027 (May 20\, 2026).
+ \nhttps://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calen
+ dar-2026-2027-.pdf\nStatic import\; later district changes will not sync au
+ tomatically.
+LAST-MODIFIED:20261010T192727Z
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:Mad for Plaid
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-UID:75h62dr265gmabb46tgm4b9k68p36b9o64qm6bb360rj2pb568p66or6co@google.com
-CREATED:20261119T135425Z
-LAST-MODIFIED:20261119T135425Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Christmas Hair/Headbands/Hats
+SUMMARY:ASD-S: Grades 1-5: First day
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VTIMEZONE
@@ -1020,6 +1020,28 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000F756E60BE045DD01000000000000000
+ 01000000004D5E2865AFA19428ADD602A269B3E7C
+SUMMARY:JVG GAME vs RNS @ Arthur Miller Lower 4pm
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:040000008200E00074C5B7101A82E00800000000C9B8340EAC4ADD01000000000000000
  01000000016468F6C73F114488AF692E3BA11C030
 SUMMARY:VB Practice AM Upper 3:15-4:15pm
@@ -1045,28 +1067,6 @@ BEGIN:VEVENT
 UID:040000008200E00074C5B7101A82E0080000000009EC0418AC4ADD01000000000000000
  01000000068E08AC837755745B11FF7D3F3317EE2
 SUMMARY:JV Boys Practice RHS 4-5pm
-DTSTART;VALUE=DATE:20260923
-DTEND;VALUE=DATE:20260924
-CLASS:PUBLIC
-PRIORITY:5
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-SEQUENCE:0
-X-MICROSOFT-CDO-APPT-SEQUENCE:0
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:0
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:040000008200E00074C5B7101A82E00800000000F756E60BE045DD01000000000000000
- 01000000004D5E2865AFA19428ADD602A269B3E7C
-SUMMARY:JVG GAME vs RNS @ Arthur Miller Lower 4pm
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 CLASS:PUBLIC
@@ -1284,9 +1284,9 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:040000008200E00074C5B7101A82E0080000000030C45B9C0950DD01000000000000000
- 010000000F7417865725B46409543BB9451F81316
-SUMMARY:VB Practice RHS 3:15-4pm
+UID:040000008200E00074C5B7101A82E00800000000D1EEECB7DE45DD01000000000000000
+ 010000000639EB28ECC468F45A15A8055FF381F70
+SUMMARY:JVB GAME vs MCS @ Arthur Miller Lower
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
 CLASS:PUBLIC
@@ -1306,9 +1306,9 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:040000008200E00074C5B7101A82E00800000000D1EEECB7DE45DD01000000000000000
- 010000000639EB28ECC468F45A15A8055FF381F70
-SUMMARY:JVB GAME vs MCS @ Arthur Miller Lower
+UID:040000008200E00074C5B7101A82E0080000000030C45B9C0950DD01000000000000000
+ 010000000F7417865725B46409543BB9451F81316
+SUMMARY:VB Practice RHS 3:15-4pm
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
 CLASS:PUBLIC
@@ -1482,6 +1482,28 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E008000000007EE9B8A63D53DD01000000000000000
+ 010000000B8DB44221CD68A46AACBD5FACD1C83CE
+SUMMARY:JVB Practice 4-5pm Arthur Miller Upper
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:040000008200E00074C5B7101A82E00800000000FAD78E7CDD45DD01000000000000000
  010000000E30DFC8069802F46AADFD7F1CC5F16C0
 SUMMARY:VB GAME @ SMS 4pm
@@ -1507,28 +1529,6 @@ BEGIN:VEVENT
 UID:040000008200E00074C5B7101A82E0080000000002D3F0443D53DD01000000000000000
  010000000204754FA76086C44901643FEFAA873A9
 SUMMARY:VG PRACTICE 4-5pm Arthur Miller Upper
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-CLASS:PUBLIC
-PRIORITY:5
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-SEQUENCE:0
-X-MICROSOFT-CDO-APPT-SEQUENCE:0
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:0
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:040000008200E00074C5B7101A82E008000000007EE9B8A63D53DD01000000000000000
- 010000000B8DB44221CD68A46AACBD5FACD1C83CE
-SUMMARY:JVB Practice 4-5pm Arthur Miller Upper
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 CLASS:PUBLIC
@@ -1593,28 +1593,6 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:040000008200E00074C5B7101A82E00800000000AC1D4E6EDF45DD01000000000000000
- 010000000794EBCE29C973649A61992D3F06A7A83
-SUMMARY:JVB GAME vs SCS @ Arthur Miller
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-CLASS:PUBLIC
-PRIORITY:5
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-SEQUENCE:0
-X-MICROSOFT-CDO-APPT-SEQUENCE:0
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:0
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
 UID:040000008200E00074C5B7101A82E0080000000040381199DD45DD01000000000000000
  010000000DE012A1AA2B52A4A889E423FB8A5CB82
 SUMMARY:VB GAME @ QMS 4pm
@@ -1637,11 +1615,11 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:040000008200E00074C5B7101A82E00800000000729254BD3D53DD01000000000000000
- 010000000C3A9504F8E62CF4FAECB6D64A0622DFA
-SUMMARY:VG Practice 4pm -5pm Arthur Miller Lower
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
+UID:040000008200E00074C5B7101A82E00800000000AC1D4E6EDF45DD01000000000000000
+ 010000000794EBCE29C973649A61992D3F06A7A83
+SUMMARY:JVB GAME vs SCS @ Arthur Miller
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
 CLASS:PUBLIC
 PRIORITY:5
 TRANSP:TRANSPARENT
@@ -1684,6 +1662,28 @@ BEGIN:VEVENT
 UID:040000008200E00074C5B7101A82E008000000003922BECC6447DD01000000000000000
  01000000038EBF9405ACE204F83C4FB8C75BF1D1E
 SUMMARY:VB Practice Arthur Miller Lower 3:15-4:15
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000729254BD3D53DD01000000000000000
+ 010000000C3A9504F8E62CF4FAECB6D64A0622DFA
+SUMMARY:VG Practice 4pm -5pm Arthur Miller Lower
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 CLASS:PUBLIC
@@ -1835,9 +1835,9 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:040000008200E00074C5B7101A82E00800000000027046CCE645DD01000000000000000
- 010000000780114C53285554B841116EBD840961E
-SUMMARY:JVG GAME @ SMS
+UID:040000008200E00074C5B7101A82E00800000000F4371CC1DC45DD01000000000000000
+ 01000000014554A1F0193F3438EB34FD89E545205
+SUMMARY:VG GAME @ HMS
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 CLASS:PUBLIC
@@ -1857,9 +1857,9 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:040000008200E00074C5B7101A82E00800000000F4371CC1DC45DD01000000000000000
- 01000000014554A1F0193F3438EB34FD89E545205
-SUMMARY:VG GAME @ HMS
+UID:040000008200E00074C5B7101A82E00800000000027046CCE645DD01000000000000000
+ 010000000780114C53285554B841116EBD840961E
+SUMMARY:JVG GAME @ SMS
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 CLASS:PUBLIC
@@ -2099,6 +2099,28 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000816E221C9455DD01000000000000000
+ 01000000041EDFCA6CE536E4986859F84724F8C00
+SUMMARY:BADMINTON TEAM PRACTICE 3-4:30
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:040000008200E00074C5B7101A82E00800000000D0033A42DE45DD01000000000000000
  010000000388A7EC5D835CC47AEABE9B32F364771
 SUMMARY:VG Semi-finals
@@ -2124,28 +2146,6 @@ BEGIN:VEVENT
 UID:040000008200E00074C5B7101A82E00800000000DC2C43E1E645DD01000000000000000
  010000000065A883AF1BD8A4A93796C63B88FE98F
 SUMMARY:JVG Semi Finals
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-CLASS:PUBLIC
-PRIORITY:5
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-SEQUENCE:0
-X-MICROSOFT-CDO-APPT-SEQUENCE:0
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:0
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:040000008200E00074C5B7101A82E00800000000816E221C9455DD01000000000000000
- 01000000041EDFCA6CE536E4986859F84724F8C00
-SUMMARY:BADMINTON TEAM PRACTICE 3-4:30
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 CLASS:PUBLIC
@@ -2725,6 +2725,28 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000C3501D3CEE7CDD01000000000000000
+ 0100000002A4C2DEE67805B4E877B2723E78836B6
+SUMMARY:VB BB 4:15-5:15pm
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:040000008200E00074C5B7101A82E00800000000A1AED630EE7CDD01000000000000000
  01000000005191BB323939D48B3C69F61EB5BA1DA
 SUMMARY:JVB BB Practice 3:15-4:15
@@ -2748,11 +2770,11 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:040000008200E00074C5B7101A82E00800000000C3501D3CEE7CDD01000000000000000
- 0100000002A4C2DEE67805B4E877B2723E78836B6
-SUMMARY:VB BB 4:15-5:15pm
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+UID:040000008200E00074C5B7101A82E008000000006E8A18B3F983DD01000000000000000
+ 0100000006405663CEC9E8A418BBC3126F86AA6CA
+SUMMARY:VG GAME @ HMMS 4pm
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 CLASS:PUBLIC
 PRIORITY:5
 TRANSP:TRANSPARENT
@@ -2795,28 +2817,6 @@ BEGIN:VEVENT
 UID:040000008200E00074C5B7101A82E00800000000BB240AC8F983DD01000000000000000
  0100000000C8A0AF672F2F7428CB40017A7A3CB5D
 SUMMARY:JV Girls Practice 4:30-6pm
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-CLASS:PUBLIC
-PRIORITY:5
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-SEQUENCE:0
-X-MICROSOFT-CDO-APPT-SEQUENCE:0
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:0
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:040000008200E00074C5B7101A82E008000000006E8A18B3F983DD01000000000000000
- 0100000006405663CEC9E8A418BBC3126F86AA6CA
-SUMMARY:VG GAME @ HMMS 4pm
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 CLASS:PUBLIC
@@ -2880,6 +2880,28 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E008000000005D0279AE3687DD01000000000000000
+ 01000000093B89A556BC3EE4CBAD615F3B791CB90
+SUMMARY:*VB Game @ HMS 4pm
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:040000008200E00074C5B7101A82E00800000000C1B6AB04FA83DD01000000000000000
  010000000FCAEFED1A149C84096615D6FAA030C7F
 SUMMARY:JV Girls Practice 2:45-4:15
@@ -2905,28 +2927,6 @@ BEGIN:VEVENT
 UID:040000008200E00074C5B7101A82E008000000001BAD2911FA83DD01000000000000000
  01000000069E337E3DFBC9D42A019637CD0D6D168
 SUMMARY:VG Practice 4:15-5:30
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-CLASS:PUBLIC
-PRIORITY:5
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-SEQUENCE:0
-X-MICROSOFT-CDO-APPT-SEQUENCE:0
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:0
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:040000008200E00074C5B7101A82E008000000005D0279AE3687DD01000000000000000
- 01000000093B89A556BC3EE4CBAD615F3B791CB90
-SUMMARY:*VB Game @ HMS 4pm
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 CLASS:PUBLIC
@@ -3128,6 +3128,829 @@ UID:040000008200E00074C5B7101A82E008000000000908B3476586DD01000000000000000
 SUMMARY:VB GAME @ RNS 4pm
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000426CE722C89ADD01000000000000000
+ 0100000000E3CEFD94604C44B9A46008B6A1CC21A
+SUMMARY:JV GIRLS Practice 3-4:15
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E008000000009BF7D8D0C49ADD01000000000000000
+ 0100000005460E6008B4C074784200D5AE05414B5
+SUMMARY:Varsity Girls Practice 415-530
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000A914EE03C59ADD01000000000000000
+ 010000000928399E41A27DF4DB9F20A306EAE7459
+SUMMARY:Varsity Boys Practice 2:50-4pm
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000240C1B57C89ADD01000000000000000
+ 01000000076D0E33329281D4394E2A27423E7523A
+SUMMARY:VG GAME @ QMS
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E0080000000064A21B58C99ADD01000000000000000
+ 0100000004470FCE3DEFDF145A0DF022BBA094686
+SUMMARY:JV GIRLS HOME GAME vs VCA
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000D3CE8508CB9ADD01000000000000000
+ 010000000949DC5766982EB419BF28B2FDE48A344
+SUMMARY:VB GAME @ QMS
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000BE8D3A52CB9ADD01000000000000000
+ 0100000009C572C38575DAB4CAD3FAB6FFDFD380F
+SUMMARY:VB HOME GAME vs HMS
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000E4935170C89ADD01000000000000000
+ 010000000D8002C6339E9964C941F0CD8DB08F64F
+SUMMARY:VG HOME GAME vs QMS
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E0080000000067265876CA9ADD01000000000000000
+ 0100000002AC9E395F5FC2141A31A6D65B50944BB
+SUMMARY:JV GIRLS GAME @ VCA
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000F2C8590ECD9ADD01000000000000000
+ 0100000003FAB19DAD944744A948836F765729A17
+SUMMARY:JV BOYS HOME GAME VS SMS
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000FEA5256DC99ADD01000000000000000
+ 0100000001C3CB5AA0E62BB4FBBE243FFF30136CB
+SUMMARY:JV GIRLS HOME GAME vs HMS
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E0080000000087E68536CD9ADD01000000000000000
+ 0100000002B36F12C2C6CD740919D6FECD681972D
+SUMMARY:JV BOYS GAME @ MCS
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000F3E3DB7AC89ADD01000000000000000
+ 010000000AD72E3D50031134DB4475D2AB2D5AA2D
+SUMMARY:VG GAME @ SMS
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000D48BF598C99ADD01000000000000000
+ 010000000D2766F89B0A9A743AEA4B493F7A26E2D
+SUMMARY:JV GIRLS GAME @ VCA
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000BCA9B0B7C99ADD01000000000000000
+ 010000000B4CDCAF097AC0B49B6F27170DE3A8690
+SUMMARY:JV GIRLS HOME GAME VS HMS
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E0080000000033758D43CD9ADD01000000000000000
+ 01000000061037E63BBB100428B4BF79A85A76BFF
+SUMMARY:JV BOYS HOME GAME VS SCS
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E0080000000010189053CD9ADD01000000000000000
+ 010000000EEA364BA836E6B4C82F97165550A18FA
+SUMMARY:JV BOYS HOME GAME VS MCS
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E008000000000EEF4964CD9ADD01000000000000000
+ 01000000030C1EE8AE71C21489A9EC9A75189DF0D
+SUMMARY:JV BOYS GAME @ SCS
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E008000000005A95B7C6C99ADD01000000000000000
+ 010000000252A0F789F33DF45B0CC6C772EC8E33C
+SUMMARY:JV GIRLS GAME @ HMS
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000A64F198AC89ADD01000000000000000
+ 010000000C7570F23BB83D14E8B15F7867D029FB2
+SUMMARY:VG HOME GAME vs QMS
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000081EA794C89ADD01000000000000000
+ 010000000D3049417ACA356459749CA0DB38FAA86
+SUMMARY:VG GAME @ SMS
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E0080000000036AD5796CB9ADD01000000000000000
+ 0100000005C6B46FCF58F1846A47CBD8504C67D1D
+SUMMARY:VB GAME @ HMS
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000CC8BA6D3C99ADD01000000000000000
+ 01000000003DFA111C1C4C54B856462916213A408
+SUMMARY:JV GIRLS GAME @ MCS
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000A560E1A5CB9ADD01000000000000000
+ 010000000B8BD4DC11B9FAC438112A54330D68186
+SUMMARY:VB HOME GAME vs RNS
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E008000000001FBEF8A2C89ADD01000000000000000
+ 0100000008F97A23B5A750B40B2C184FC1C1DED89
+SUMMARY:VG GAME @ HMMS
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000856CE8E5C99ADD01000000000000000
+ 010000000297396925844F64193F24488801F2EC2
+SUMMARY:JV GIRLS HOME GAME vs MCS
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000E6C45377CD9ADD01000000000000000
+ 010000000BC850EB1F1BC87449D11AF979E101F35
+SUMMARY:JV BOYS GAME @ MCS
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000BFA2BBC9CB9ADD01000000000000000
+ 010000000A4B65C04A6AA5B48933816BB3C155E6E
+SUMMARY:VB HOME GAME vs VCA
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E008000000001B4C84BFC89ADD01000000000000000
+ 01000000034A38A55DDA60E4DB1DDB9A60B465243
+SUMMARY:VG HOME GAME vs SMS
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E008000000009D9C2CE0CB9ADD01000000000000000
+ 0100000003593C145F5EBBA418ACC61240AF37F79
+SUMMARY:VB GAME @ HMMS
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000C5100683CD9ADD01000000000000000
+ 010000000AFCCA40F6B01104B9B5EA29C9FC04140
+SUMMARY:JV BOYS GAME @ SMS
+DTSTART;TZID=Atlantic Standard Time:20270210T080000
+DTEND;TZID=Atlantic Standard Time:20270210T083000
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E008000000001A7437AEC89ADD01000000000000000
+ 010000000309CC0387ADEFA48A1416C732B74AE1F
+SUMMARY:VG HOME Game vs HMMS
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000310AAB24CC9ADD01000000000000000
+ 0100000004CEE20283B42554CAAD5244503CAB098
+SUMMARY:VB GAME @ RPS
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E0080000000056ED954ACC9ADD01000000000000000
+ 010000000C0EB7511F93EBF408F2866B1E5454D2A
+SUMMARY:VB/ JVB Semi Finals
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E008000000001C9561C9C89ADD01000000000000000
+ 0100000005AFB61C94431AF4D8F1995A3F58EB2F6
+SUMMARY:VG/ JVG SEMI FINALS
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E00800000000E1EA8452CC9ADD01000000000000000
+ 01000000008DD2F85C7075F4B87E64FC00A9EA2E6
+SUMMARY:VB/ JVB Finals
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+CLASS:PUBLIC
+PRIORITY:5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+X-MICROSOFT-CDO-APPT-SEQUENCE:0
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:040000008200E00074C5B7101A82E008000000002CAF08D6C89ADD01000000000000000
+ 01000000082ABFA407FBD1B4F9EF92C4902852676
+SUMMARY:VG/ JVG FINALS
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
 CLASS:PUBLIC
 PRIORITY:5
 TRANSP:TRANSPARENT
